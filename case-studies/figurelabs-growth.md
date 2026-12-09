@@ -1,6 +1,6 @@
 # FigureLabs · International growth for AI scientific visualization
 
-[Portfolio](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/README.md) · [中文介绍](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/README.zh-CN.md)
+[Portfolio](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/README.md) · [中文介绍](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/README.zh-CN.md)
 
 **Aiden Duan · Growth Lead · December 1, 2025–present**
 
@@ -22,7 +22,7 @@ Review country-level business performance alongside advertising results and soci
 
 Execute search keyword and copy updates, brand exclusions, multilingual messaging, and creator-ad targeting and naming changes.
 
-[Multimarket acquisition case](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/multimarket-acquisition.md)
+[Multimarket acquisition case](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/multimarket-acquisition.md)
 
 ### 2. Turn growth tasks into executable agent workflows
 
@@ -30,7 +30,7 @@ Connect Codex, MCP tools, advertising APIs, analytics, and team documents. Defin
 
 Apply the workflow to daily and weekly reporting and real campaign updates. Document the setup so teammates can repeat the connection process using their own authorized accounts.
 
-[Agent-assisted operations case](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/agent-assisted-ad-operations.md)
+[Agent-assisted operations case](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/agent-assisted-ad-operations.md)
 
 ### 3. Explain the product through researcher tasks
 
@@ -38,7 +38,7 @@ Work on homepage positioning, navigation, feature demonstrations, publication ex
 
 Coordinate website content and prototypes across desktop and mobile experiences.
 
-[Product messaging and conversion case](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/product-messaging-and-conversion.md)
+[Product messaging and conversion case](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/product-messaging-and-conversion.md)
 
 ## Delivered work and current status
 
