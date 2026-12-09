@@ -27,11 +27,10 @@ I work across paid acquisition, market prioritization, creator advertising, webs
 - **[Advertising operations](./agent-assisted-ad-operations.md):** workflow design, reporting definitions, and verification after campaign changes.
 - **[Multimarket acquisition](./multimarket-acquisition.md):** market selection, search intent, multilingual messaging, and creator advertising.
 - **[Product messaging and conversion](./product-messaging-and-conversion.md):** researcher use cases, website content, and the evaluation plan.
-- **[Product demo animation Skill](https://github.com/aidenduan-growth/software-demo-mg-animation):** a public implementation with renderers, example assets, and a rendered preview.
 
 ## Evidence and measurement
 
-The linked cases describe delivered work and distinguish ongoing work from completed operations. The public animation repository provides an inspectable implementation. Acquisition lift, time saved, and website conversion gains are not quantified here.
+The linked cases describe delivered work and distinguish ongoing work from completed operations. Acquisition lift, time saved, and website conversion gains are not quantified here.
 
 For campaign evaluation, I keep platform-attributed conversions separate from backend business totals and compare consistent account sets, date ranges, and metric definitions.
 
@@ -48,4 +47,4 @@ For campaign evaluation, I keep platform-attributed conversions separate from ba
 - **增长运营：**设计数据查询、广告修改和结果核验流程，用于日报周报与日常维护，并整理同事可复用的接入指引。
 - **产品营销：**与产品、设计和内容同事协作，推进首页、导航、功能演示、发表案例与作者奖励内容。
 
-定时报表与广告操作流程已用于实际工作；官网规划与原型仍在推进。公开的[动画 Skill 仓库](https://github.com/aidenduan-growth/software-demo-mg-animation)提供了可查看的脚本、素材与演示。获客提升、节省工时和官网转化变化暂未在本页量化。
+定时报表与广告操作流程已用于实际工作；官网规划与原型仍在推进。获客提升、节省工时和官网转化变化暂未在本页量化。
