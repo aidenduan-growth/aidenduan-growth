@@ -8,13 +8,13 @@ A portable Agent Skill for generating crisp, deterministic `1920×1080`, `60fps`
 
 ## Installation (Cross-Agent Compatible)
 
-Unzip `figurelabs-ui-mg-animation/` into the `skills/` directory of your preferred coding agent:
+Unzip `software-demo-mg-animation/` into the `skills/` directory of your preferred coding agent:
 
-- **Antigravity (Global)**: `~/.gemini/config/skills/figurelabs-ui-mg-animation/`
-- **Antigravity (Project / Team Git Repo)**: `<repo>/.agents/skills/figurelabs-ui-mg-animation/`
-- **Claude Code**: `~/.claude/skills/figurelabs-ui-mg-animation/` (or `<repo>/.claude/skills/`)
-- **Cursor**: `<repo>/.cursor/skills/figurelabs-ui-mg-animation/`
-- **Codex**: `~/.codex/skills/figurelabs-ui-mg-animation/`
+- **Antigravity (Global)**: `~/.gemini/config/skills/software-demo-mg-animation/`
+- **Antigravity (Project / Team Git Repo)**: `<repo>/.agents/skills/software-demo-mg-animation/`
+- **Claude Code**: `~/.claude/skills/software-demo-mg-animation/` (or `<repo>/.claude/skills/`)
+- **Cursor**: `<repo>/.cursor/skills/software-demo-mg-animation/`
+- **Codex**: `~/.codex/skills/software-demo-mg-animation/`
 
 ## Contents
 - `SKILL.md` — Core workflow, quality gates, and non-negotiable visual & motion standards.

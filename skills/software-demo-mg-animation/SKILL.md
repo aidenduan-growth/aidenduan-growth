@@ -1,5 +1,5 @@
 ---
-name: figurelabs-ui-mg-animation
+name: software-demo-mg-animation
 description: >-
   Use for any FigureLabs MG animation in native macOS Swift (60fps, 24 Mbps
   H.264). Part A: crisp 1920×1080 landscape UI motion-graphics product demos,
@@ -7,23 +7,28 @@ description: >-
   PPTX editing flows, seamless infinite showcase galleries. Part B: editorial
   9:16 (1080×1920) text-to-video / scientific animation showcase ads with top
   wordmark, hero video, Reference keyframes and scrolling Prompt copy,
-  multilingual (EN, zh-TW, KO, zh-CN, JA), original audio preserved.
+  multilingual (EN, zh-TW, KO, zh-CN, JA), original audio preserved. Part C:
+  flagship 1920×1080 brand launch & product promo films with synchronized 44.1
+  kHz stereo foley audio, multi-scene 60fps stitching, and 4× Retina transparent
+  UI PNGs.
 ---
-# FigureLabs MG Animation Skill (UI motion graphics + 9:16 text-to-video showcase)
+# FigureLabs MG Animation Skill (UI motion graphics + 9:16 text-to-video showcase + brand promo)
 
-This skill combines two FigureLabs video workflows. Pick the part that matches the job:
+This skill combines three FigureLabs video workflows. Pick the part that matches the job:
 
 - **Part A — UI Motion Graphics (1920×1080 landscape)**: code-built product UI demos, Quick Start walkthroughs, canvas/flowchart/plot editing demos, PPTX editing flows, seamless showcase walls.
 - **Part B — Text-to-Video Showcase (1080×1920 vertical, 9:16)**: turn a scientific animation clip into a vertical editorial showcase ad with top wordmark, hero video, Reference keyframes and scrolling Prompt copy, multilingual.
+- **Part C — Brand & Product Promo (1920×1080 landscape, with stereo foley audio)**: multi-scene flagship brand launch / product promo films (elastic string launch, co-branded AI tracking shots, macro composer zoom, 34° Split Layers, trampoline finale), frame-aligned 60fps stitching, 4× Retina transparent UI PNG exports.
 
-Both parts render in native macOS Swift at 60fps, 24 Mbps H.264.
+All three parts render in native macOS Swift at 60fps, 24 Mbps H.264.
 
 ## Package location
-All files live in this folder (`skills/figurelabs-ui-mg-animation/`):
+All files live in this folder (`skills/software-demo-mg-animation/`):
 - Part A files: `README.md`, `references/`, `examples/`, `scripts/`.
 - Part B files: `t2v-showcase/templates/render_ad.swift` and `t2v-showcase/assets/logo.png`. The two `logo.png` files are identical.
+- Part C files: `brand-promo/references/`, `brand-promo/examples/`, `brand-promo/scripts/`.
 
-**Environment note:** both Swift renderers target macOS (CoreGraphics, AVFoundation, WebKit) and require `swiftc`.
+**Environment note:** the Swift renderers target macOS (CoreGraphics, AVFoundation, WebKit) and require `swiftc`.
 
 ---
 
@@ -201,3 +206,64 @@ Copy verified MP4s to `~/Desktop/` when requested and return clickable `file://`
 
 - **Logo Mask**: [t2v-showcase/assets/logo.png](./t2v-showcase/assets/logo.png) (official FigureLabs wordmark, black-on-transparent, tinted to `#181A1F` at render time)
 - **Renderer Template**: [t2v-showcase/templates/render_ad.swift](./t2v-showcase/templates/render_ad.swift) (complete multi-language 60fps Swift renderer supporting `--lang en | zh-TW | ko` and `--preview`)
+
+---
+
+# Part C — Brand & Product Promo (1920×1080, with stereo foley audio)
+
+Part C files live in `./brand-promo/`. Note: the renderers reference `assets/agents/{openai,claude,gemini}.svg.png` and `assets/nano/` layer images, which were not included in the uploaded package; supply them per project. The FigureLabs wordmark is available at `examples/assets/logo.png`.
+
+# FigureLabs Brand & Product Promo MG Video Skill (Native macOS Swift)
+
+Produces broadcast-grade `1920×1080 @ 60fps` H.264 + 44.1 kHz stereo AAC brand/product promo videos (and 4× Retina transparent PNG UI assets) entirely in native macOS Swift—no After Effects, no `ffmpeg`, no external audio libraries.
+
+## Brand & Visual Standards (Non-Negotiable)
+
+1. **Official Surface**: `#FDFDFD` (`R:253 G:253 B:253`) studio light canvas throughout every scene.
+2. **Official Brand Mark Only**: Always render the official pure-black `FigureLabs` wordmark (`examples/assets/logo.png`). Never invent a separate badge or icon next to it.
+3. **Official Third-Party AI Icons Only**: Never hand-draw approximations of OpenAI, Claude, or Gemini logos. Always rasterize official SimpleIcons SVG paths to `512×512` transparent PNGs (`brand-promo/assets/agents/{openai,claude,gemini}.svg.png`).
+4. **Poised Jet-Black MG Pointer**: Upright, large (`1.92×`–`2.25×`) rounded jet-black arrow (`#111827` with `1.35px` crisp white separation rim), moving strictly on smooth cubic Bézier arcs with zero jitter.
+5. **Product-First Copy**: Emphasize FigureLabs' real creative capabilities (`Text Edit`, `Region Redraw`, `Split Layers`, `Style`, `Upscale HD`, `Resize`, `Remove BG`) rather than developer/MCP jargon.
+
+## Modular Multi-Scene Workflow
+
+Build and iterate complex promo films as **independent scene renderers** (`render_s1_to_s3.swift`, `render_s3_chatgpt_zoom.swift`, `render_s4_product.swift`, `render_s5_finale.swift`), each supporting `--preview` (16-frame PNG contact sheet) and default full MP4 + stereo foley render, then stitch into one continuous 60fps master.
+
+### 1. Five-Act Flagship Promo Architecture (`~22s`)
+Consult [Promo Architecture & Recipes](./brand-promo/references/promo-architecture.md) for exact math and code patterns:
+- **S1 — Elastic String Launch (`0.00–1.28s`)**: Delicate cosine-bell hairline string (`1.4–2.2px`) plucks and catapults the official `FigureLabs` wordmark.
+- **S2 — Hero Value Proposition (`1.28–4.73s`)**: `FigureLabs | Use it in your Agent [OpenAI] [Claude]` morphs cleanly into centered `Your AI Scientific Illustrator` (`HelveticaNeue-Medium 84pt`, tracking `-2.0`) + dual CTA pills (`Enter FigureLabs Canvas →` and `Use it in your Agent`).
+- **S3 — Co-Branded Tracking Shot & Macro Composer (`5.76s`)**:
+  - Click collapses headline + CTA into black balls → top ball expands to `FigureLabs` alongside a sculptural tapered `#18181B` `×` (`-45° → 0°` elastic rotate-in) cycling matched-weight `Claude → Gemini → ChatGPT` (`~0.76s` each).
+  - Lower ball glides right along a calligraphic organic Bézier curve (`~2.3s`, unhurried) and morphs into a sleek single-line ChatGPT pill (`+ Ask ChatGPT ... 6.0 ⌄  🎙  ●↑`).
+  - Snappy `0.32s` macro zoom-in (`1.80×`) holds clearly on `+ Ask ChatGPT` (`~0.46s`), types the prompt while panning right to center `6.0 ⌄  🎙  ●↑`, clicks `↑` → spinner.
+- **S4 — Pure Figure Product Demo & 34° Split Layers (`8.67s`)**:
+  - Opens directly from S3's exact `1.80×` zoomed pill with **zero deceleration stop** (`easeInOutQuart(norm(t, 0.00, 0.72))`), blooming into a pure scientific mechanism figure.
+  - Click slides figure LEFT and reveals a clean 7-row Icon+Title right panel → demonstrates **`Text Edit`** (floating inspector card + live text swap), **`Region Redraw`** (smooth freehand lasso + shimmer + asset swap), and **`Split Layers`** (stationary-camera `34°` GPU `CIPerspectiveTransform` 4-tier camera-closer floating stack).
+- **S5 — Trampoline-Line Relay Finale (`2.90s`)**: Left figure collapses into the S1 hairline string; right panel condenses into a black ball that leaps left, plucks the string to catapult `FigureLabs` on the left, bounces right onto the gliding string to launch `Scientific figures, made simple.` on the right, and lands home on the `'i'` dot.
+
+### 2. Zero-Hitch Seam Continuity Rules (Critical!)
+Whenever joining two standalone Swift renderers (`Scene A` → `Scene B`):
+1. **Sub-Pixel Geometry Match**: Match font size, tracking, card `cx/cy/w/h/r`, spinner angle (`ang0 + t * 9.5`), pointer `(x, y)`, and pointer `scale` analytically between `Scene A (t = end)` and `Scene B (t = 0)`.
+2. **Eliminate Double-Stop Easing**: Never end `Scene A` with an `easeInOut` deceleration into a still pose AND start `Scene B` with a second `easeInOut` from zero velocity on the same transition. Keep the entire camera pull-back + morph inside **one single curve** in `Scene B` starting at `t = 0.00s`.
+3. **Never Use `AVAssetExportPresetPassthrough` for Splices**: Cutting H.264 mid-GOP or joining separate MP4s with `Passthrough` creates multi-segment edit lists (`elst`) and visible 2–4 frame decoder stutters in QuickTime. Always stitch with **`scripts/stitch_full_promo.swift`**, which quantizes every segment to exact `1/60s` frames and exports a **single continuous 60fps H.264 + AAC stream** via `AVMutableVideoComposition` + `AVAssetExportPresetHighestQuality`.
+
+### 3. Visual Verification Gates
+- **Per-Scene Gate**: Compile with `swiftc -O render_<scene>.swift -o render_<scene> && ./render_<scene> --preview`, then inspect `preview/<scene>_sheet.png` via `read_file`.
+- **Full-Film Seam Gate**: Run `stitch_full_promo.swift`, which automatically extracts a 16-frame contact sheet sampling `±0.02s` on **both sides of every splice** (`full_promo_sheet.png`), and inspect via `read_file` before delivering to `~/Desktop/`.
+
+### 4. Exporting 4× Retina Transparent UI PNGs
+When the user requests an HD PNG of any UI pill, badge, or card from the video, adapt `scripts/export_hd_ui_png.swift` to render directly at `4.0×` CoreGraphics scale onto a transparent canvas with clean drop-shadow padding and official vector/512px icons.
+
+## Bundled Scripts, References & Examples
+
+- **References**:
+  - [references/promo-architecture.md](./brand-promo/references/promo-architecture.md) — Exact seam math, GPU `CIPerspectiveTransform` 34° Split Layers, stereo 44.1 kHz foley synthesizer, and common pitfalls.
+- **Scripts**:
+  - [scripts/stitch_full_promo.swift](./brand-promo/scripts/stitch_full_promo.swift) — Frame-aligned 60fps single-GOP re-encoder + automated seam contact sheet verifier.
+  - [scripts/export_hd_ui_png.swift](./brand-promo/scripts/export_hd_ui_png.swift) — 4× Retina transparent-background PNG UI exporter.
+- **Flagship Reference Renderers** (`./examples/`):
+  - [examples/render_s1_to_s3.swift](./brand-promo/examples/render_s1_to_s3.swift) — S1 elastic string launch + S2 Hero layout.
+  - [examples/render_s3_chatgpt_zoom.swift](./brand-promo/examples/render_s3_chatgpt_zoom.swift) — S3 co-branded `FigureLabs × AI` tracking shot + macro single-line ChatGPT `6.0` pill.
+  - [examples/render_s4_product.swift](./brand-promo/examples/render_s4_product.swift) — S4 pure figure bloom + `Text Edit`, `Region Redraw`, and GPU 34° `Split Layers`.
+  - [examples/render_s5_finale.swift](./brand-promo/examples/render_s5_finale.swift) — S5 symmetrical trampoline-line relay finale.
