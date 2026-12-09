@@ -52,6 +52,28 @@ FigureLabs 面向科研人群，提供科研插图、流程图和数据图表的
 
 [查看案例](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/product-messaging-and-conversion.md)
 
+## Skills（Agent 技能）
+
+我自己搭建并在日常工作中使用的 Agent Skills。每个技能是 [`skills/`](./skills) 下的一个文件夹，里面的 `SKILL.md` 可以被 AI 编程助手（Codex、Claude Code、Cursor 等）读取并按步骤执行。
+
+| 技能 | 功能 | 运行要求 |
+| --- | --- | --- |
+| [`software-demo-mg-animation`](./skills/software-demo-mg-animation) | 用原生 macOS Swift 制作 60fps 的软件产品演示 MG 动画：横屏 UI 演示、竖屏 9:16 文字生成视频展示广告、带立体声音效的多场景品牌和产品宣传片 | macOS，并安装 Xcode Command Line Tools（`swiftc`） |
+
+### 安装
+
+```bash
+npx skills add aidenduan-growth/aidenduan-growth --skill software-demo-mg-animation
+```
+
+### 使用
+
+可以直接指定技能，例如：
+
+```text
+用 $software-demo-mg-animation 给这个产品做一条 1920×1080 的 UI 演示动画。
+```
+
 ## 常用工具
 
 Codex · MCP · API · Google Ads · Meta Ads · GA4 · Mixpanel
