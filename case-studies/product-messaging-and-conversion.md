@@ -1,6 +1,6 @@
 # Product messaging and website conversion
 
-[Portfolio](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/README.md) · [中文介绍](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/README.zh-CN.md)
+[Portfolio](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/README.md) · [中文介绍](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/README.zh-CN.md)
 
 **Context:** FigureLabs website and product marketing  
 **My role:** growth lead; positioning, content planning, prototypes, and cross-functional coordination  
