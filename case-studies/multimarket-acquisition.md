@@ -1,6 +1,6 @@
 # Multimarket acquisition and creator advertising
 
-[Portfolio](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/README.md) · [中文介绍](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/README.zh-CN.md)
+[Portfolio](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/README.md) · [中文介绍](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/README.zh-CN.md)
 
 **Context:** international acquisition for FigureLabs  
 **My role:** growth lead; market analysis, paid-media operations, messaging, and creator-ad coordination  
