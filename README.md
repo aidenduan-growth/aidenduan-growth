@@ -1,16 +1,60 @@
-## Hi there 👋
+# Marketing × AI Agents
 
-<!--
-**a18382268044-arch/a18382268044-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Growth Lead at [FigureLabs](https://www.figurelabs.ai) · Shenzhen**
 
-Here are some ideas to get you started:
+8 years in international marketing, from DTC brands to AI applications. I work across paid acquisition, conversion optimization, creator partnerships, and growth analytics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I use AI agents to turn everyday growth tasks into repeatable workflows—from reading campaign data to executing and verifying updates.
+
+[中文介绍](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/README.zh-CN.md)
+
+## What I work on
+
+| Area | My work |
+| --- | --- |
+| Paid acquisition | Google Ads and Meta Ads; campaign structure, keywords, creative, and budget decisions |
+| International growth | Market prioritization and multilingual campaigns |
+| Creator marketing | Instagram content, KOL partnerships, and Meta Partnership Ads |
+| Conversion | Landing pages, product messaging, and product demonstrations |
+| Growth operations | GA4, Mixpanel, recurring reports, and agent-assisted execution |
+
+## Selected work
+
+### 01 · Agent-assisted advertising operations
+
+Connected Codex, advertising APIs, analytics, and team documents to support campaign analysis, recurring reports, and verified campaign updates. Documented a repeatable setup process for teammates.
+
+**In practice:** daily and weekly reporting; campaign changes with platform read-back checks.
+
+[Read the case →](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/agent-assisted-ad-operations.md)
+
+### 02 · Multimarket acquisition and creator ads
+
+Work across search advertising, multilingual messaging, and creator-authorized ads. Use country-level business performance and audience data to guide market selection and campaign structure.
+
+**In practice:** search keyword and copy updates; creator-ad targeting and naming; market analysis.
+
+[Read the case →](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/multimarket-acquisition.md)
+
+### 03 · Product messaging and website conversion
+
+Translate scientific-visualization features into clear researcher use cases. Work on homepage messaging, navigation, demonstrations, publication examples, and author-program content.
+
+**In progress:** website planning, content, and prototypes. Conversion impact is still to be evaluated.
+
+[Read the case →](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/product-messaging-and-conversion.md)
+
+## Current role
+
+**FigureLabs · Growth Lead**  
+December 2025–present
+
+FigureLabs helps researchers generate and edit scientific illustrations, flowcharts, and data plots with AI.
+
+## Tools I use
+
+Codex · MCP · APIs · Google Ads · Meta Ads · GA4 · Mixpanel
+
+---
+
+Learn by doing. Share what works.
