@@ -1,4 +1,6 @@
-# 增长 × AI Agent
+# Aiden Duan
+
+**海外增长 · AI Agent 工作流**
 
 **FigureLabs 增长负责人 · 深圳**
 
@@ -18,7 +20,13 @@
 | 转化优化 | 落地页、产品价值表达、功能演示与官网内容 |
 | 增长运营 | GA4、Mixpanel、定时报表与 Agent 辅助执行 |
 
-## 项目实践
+## 主项目：FigureLabs 海外增长
+
+**增长负责人 · 2025.12.01—至今**
+
+FigureLabs 面向科研人群，提供科研插图、流程图和数据图表的 AI 生成与编辑能力。我的工作将海外获客、产品价值表达与 Agent 辅助增长运营连接起来。
+
+[查看完整项目](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/figurelabs-growth.md)
 
 ### 01｜Agent 辅助广告运营
 
@@ -43,13 +51,6 @@
 **推进中：**官网规划、内容与原型。转化效果仍需上线后验证。
 
 [查看案例](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/product-messaging-and-conversion.md)
-
-## 当前经历
-
-**FigureLabs｜增长负责人**  
-2025.12.01—至今
-
-FigureLabs 面向科研人群，提供科研插图、流程图和数据图表的 AI 生成与编辑能力。
 
 ## 常用工具
 
