@@ -8,7 +8,7 @@
 
 我关注如何把真实的增长问题变成可执行、可复用的 Agent 工作流，并把已经跑通的方法分享给团队。
 
-[English](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/README.md)
+[English](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/README.md)
 
 ## 我在做什么
 
@@ -26,7 +26,7 @@
 
 FigureLabs 面向科研人群，提供科研插图、流程图和数据图表的 AI 生成与编辑能力。我的工作将海外获客、产品价值表达与 Agent 辅助增长运营连接起来。
 
-[查看完整项目](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/figurelabs-growth.md)
+[查看完整项目](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/figurelabs-growth.md)
 
 ### 01｜Agent 辅助广告运营
 
@@ -34,7 +34,7 @@ FigureLabs 面向科研人群，提供科研插图、流程图和数据图表的
 
 **已在实际工作中使用：**定时报表；通过 API 修改广告后回读核对结果。
 
-[查看案例](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/agent-assisted-ad-operations.md)
+[查看案例](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/agent-assisted-ad-operations.md)
 
 ### 02｜多市场获客与创作者广告
 
@@ -42,7 +42,7 @@ FigureLabs 面向科研人群，提供科研插图、流程图和数据图表的
 
 **已开展的工作：**关键词与文案优化、达人广告地域调整和命名管理、多市场分析。
 
-[查看案例](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/multimarket-acquisition.md)
+[查看案例](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/multimarket-acquisition.md)
 
 ### 03｜产品价值表达与官网转化
 
@@ -50,7 +50,7 @@ FigureLabs 面向科研人群，提供科研插图、流程图和数据图表的
 
 **推进中：**官网规划、内容与原型。转化效果仍需上线后验证。
 
-[查看案例](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/product-messaging-and-conversion.md)
+[查看案例](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/product-messaging-and-conversion.md)
 
 ## 常用工具
 
