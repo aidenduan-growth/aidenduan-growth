@@ -1,70 +1,51 @@
-# FigureLabs · International growth for AI scientific visualization
+# FigureLabs · International growth for an AI product
 
-[Portfolio](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/README.md) · [中文介绍](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/README.zh-CN.md)
+[Portfolio](../README.md) · [中文介绍](../README.zh-CN.md)
 
 **Aiden Duan · Growth Lead · December 1, 2025–present**
 
-## Product and growth context
-
 [FigureLabs](https://www.figurelabs.ai) helps researchers generate and edit scientific illustrations, flowcharts, and data plots with AI.
 
-My growth work connects three questions: how to reach researchers in international markets, how to explain the product's value clearly, and how to make ongoing growth operations more repeatable.
+## Growth challenge
 
-## My scope
+Reach researchers across countries and languages, explain the product through scientific tasks, and make campaign review and execution repeatable as the work spans more channels.
 
-I work across paid acquisition, market prioritization, creator advertising, website messaging, growth analytics, and agent-assisted operations. The work includes hands-on campaign maintenance and coordination with content, design, and product teammates.
+## My responsibility
 
-## Decisions and execution
+I work across paid acquisition, market prioritization, creator advertising, website messaging, growth analytics, and agent-assisted operations. I combine hands-on campaign work with coordination across product, content, and design.
 
-### 1. Connect market choices to business outcomes
+## Decisions and delivery
 
-Review country-level business performance alongside advertising results and social audience data. Use the objective of each campaign to guide evaluation: purchase acquisition, brand awareness, and follower growth each require their own measures.
-
-Execute search keyword and copy updates, brand exclusions, multilingual messaging, and creator-ad targeting and naming changes.
-
-[Multimarket acquisition case](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/multimarket-acquisition.md)
-
-### 2. Turn growth tasks into executable agent workflows
-
-Connect Codex, MCP tools, advertising APIs, analytics, and team documents. Define the account and reporting basis, analyze the data, specify the requested action, and verify the resulting platform state after execution.
-
-Apply the workflow to daily and weekly reporting and real campaign updates. Document the setup so teammates can repeat the connection process using their own authorized accounts.
-
-[Agent-assisted operations case](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/agent-assisted-ad-operations.md)
-
-### 3. Explain the product through researcher tasks
-
-Work on homepage positioning, navigation, feature demonstrations, publication examples, and author-program content. Connect generation, editing, and export capabilities to figures for papers and presentations.
-
-Coordinate website content and prototypes across desktop and mobile experiences.
-
-[Product messaging and conversion case](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/product-messaging-and-conversion.md)
-
-## Delivered work and current status
-
-| Workstream | Delivered work | Status |
+| Business question | My approach | Work delivered / status |
 | --- | --- | --- |
-| Growth operations | Recurring reports, API-based campaign updates, read-back checks, and teammate connection instructions | In practical use |
-| Acquisition | Search-ad maintenance, creator-ad changes, and market and audience analysis | Ongoing |
-| Website conversion | Messaging, page concepts, and prototypes | In progress; conversion impact requires post-launch evaluation |
+| Which markets and audiences should we investigate? | Review country-level business performance with advertising results and social audience data; evaluate campaigns against their stated objective | Market analysis, multilingual search-ad updates, brand exclusions, and creator-ad targeting and naming changes; ongoing |
+| How can recurring campaign work become repeatable? | Define the account and reporting basis, connect Codex and platform APIs, specify a change, then read the resulting platform state back | Daily and weekly reporting, campaign maintenance, and teammate connection instructions; in practical use |
+| How can researchers understand the product's value? | Start with figures for papers and presentations, then show generation, editing, and export | Website messaging, navigation, page concepts, and prototypes; in progress, with conversion impact to be evaluated after rollout |
 
-## What this project demonstrates
+## Explore the work
 
-The ability to connect market decisions, hands-on acquisition, product communication, and agent-assisted operations within one AI product's growth work.
+- **[Advertising operations](./agent-assisted-ad-operations.md):** workflow design, reporting definitions, and verification after campaign changes.
+- **[Multimarket acquisition](./multimarket-acquisition.md):** market selection, search intent, multilingual messaging, and creator advertising.
+- **[Product messaging and conversion](./product-messaging-and-conversion.md):** researcher use cases, website content, and the evaluation plan.
+- **[Product demo animation Skill](https://github.com/aidenduan-growth/software-demo-mg-animation):** a public implementation with renderers, example assets, and a rendered preview.
+
+## Evidence and measurement
+
+The linked cases describe delivered work and distinguish ongoing work from completed operations. The public animation repository provides an inspectable implementation. Acquisition lift, time saved, and website conversion gains are not quantified here.
+
+For campaign evaluation, I keep platform-attributed conversions separate from backend business totals and compare consistent account sets, date ranges, and metric definitions.
 
 ---
 
 ## 中文项目概述
 
-**FigureLabs｜AI 科研可视化产品的海外增长实践**  
-**Aiden Duan｜增长负责人｜2025.12.01—至今**
+**FigureLabs｜AI 科研可视化产品的海外增长**  
+**增长负责人｜2025.12.01—至今**
 
-我围绕海外科研人群的触达、产品价值表达和增长运营开展工作，负责效果广告、多市场分析、创作者广告、官网内容与 Agent 工作流实践，并与内容、设计和产品同事协作。
+我的工作围绕三个问题展开：在哪些市场触达研究者、如何让用户理解产品价值、如何让持续的增长工作更容易复用。
 
-三个重点方向：
+- **多市场获客：**结合国家业务表现、广告结果与受众数据确定测试方向，执行多语言搜索广告、品牌排除和达人广告调整。
+- **增长运营：**设计数据查询、广告修改和结果核验流程，用于日报周报与日常维护，并整理同事可复用的接入指引。
+- **产品营销：**与产品、设计和内容同事协作，推进首页、导航、功能演示、发表案例与作者奖励内容。
 
-1. **多市场获客：**结合国家业务表现、广告结果和受众数据选择测试方向，开展关键词、文案、品牌排除和达人广告调整。
-2. **Agent 辅助运营：**把数据查询、操作要求、API 执行和结果核验连接起来，用于日报周报与广告维护，并沉淀同事可复用的接入指引。
-3. **产品表达与转化：**围绕论文和汇报中的科研图制作任务，推进首页、导航、功能演示、发表案例和作者奖励内容。
-
-定时报表、广告操作和核验流程已在实际工作中使用；多市场获客持续推进；官网内容与原型仍在完善，转化效果需要上线后验证。
+定时报表与广告操作流程已用于实际工作；官网规划与原型仍在推进。公开的[动画 Skill 仓库](https://github.com/aidenduan-growth/software-demo-mg-animation)提供了可查看的脚本、素材与演示。获客提升、节省工时和官网转化变化暂未在本页量化。

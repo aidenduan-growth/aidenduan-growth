@@ -1,65 +1,35 @@
 # Aiden Duan
 
-**海外增长 · AI Agent 工作流**
+**AI 产品海外增长**
 
-**FigureLabs 增长负责人 · 深圳**
+[FigureLabs](https://www.figurelabs.ai) 增长负责人 · 深圳 · 2025.12—至今
 
-8 年出海营销经验，从 DTC 到 AI 应用，工作覆盖效果广告、多市场获客、创作者合作、官网转化和增长分析。
+8 年出海营销经验，从 DTC 品牌到 AI 应用，工作覆盖效果广告、转化优化、创作者合作和增长分析。我也将 AI Agent 用于报表、广告运营和产品演示，把实际工作沉淀成可复用的流程。
 
-我关注如何把真实的增长问题变成可执行、可复用的 Agent 工作流，并把已经跑通的方法分享给团队。
+[English](./README.md)
 
-[English](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/README.md)
+## 代表项目
 
-## 我在做什么
+### FigureLabs｜海外获客与增长运营
 
-| 方向 | 具体工作 |
-| --- | --- |
-| 效果广告 | Google Ads、Meta Ads；广告结构、关键词、素材与预算决策 |
-| 多市场增长 | 市场优先级、语言本地化和不同国家的投放策略 |
-| 创作者营销 | Instagram 内容、KOL 合作与达人原帖授权投流 |
-| 转化优化 | 落地页、产品价值表达、功能演示与官网内容 |
-| 增长运营 | GA4、Mixpanel、定时报表与 Agent 辅助执行 |
+围绕 AI 科研可视化产品，触达不同市场的研究者，通过实际科研任务解释产品价值，并结合业务表现评估获客方向。
 
-## 主项目：FigureLabs 海外增长
+- **获客：**Google Ads、Meta Ads、多语言投放与 KOL 原帖授权广告。
+- **运营：**定时报表、通过 API 修改广告、回读平台状态核验结果。
+- **产品营销：**与产品、设计和内容同事协作，推进官网表达、功能演示与转化规划。
 
-**增长负责人 · 2025.12.01—至今**
+[项目概览 →](./case-studies/figurelabs-growth.md) · [广告工作流](./case-studies/agent-assisted-ad-operations.md) · [多市场获客](./case-studies/multimarket-acquisition.md) · [官网工作](./case-studies/product-messaging-and-conversion.md)
 
-FigureLabs 面向科研人群，提供科研插图、流程图和数据图表的 AI 生成与编辑能力。我的工作将海外获客、产品价值表达与 Agent 辅助增长运营连接起来。
+### 产品演示视频｜可复用的 AI Agent Skill
 
-[查看完整项目](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/figurelabs-growth.md)
+将产品界面和营销需求制作成动态演示、竖屏展示广告与品牌宣传片。仓库包含技能说明、Swift 渲染脚本和 FigureLabs 示例素材。
 
-### 01｜Agent 辅助广告运营
+[![使用仓库内 FigureLabs 示例渲染的界面演示动画](https://raw.githubusercontent.com/aidenduan-growth/software-demo-mg-animation/main/docs/demo-preview.gif)](https://github.com/aidenduan-growth/software-demo-mg-animation)
 
-把 Codex、广告 API、分析工具和团队文档连接起来，支持数据查询、日报周报、广告修改与结果核验，并将同事可复用的接入方法整理成操作指引。
+[查看演示与使用方法 →](https://github.com/aidenduan-growth/software-demo-mg-animation)
 
-**已在实际工作中使用：**定时报表；通过 API 修改广告后回读核对结果。
+## 我的工作方式
 
-[查看案例](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/agent-assisted-ad-operations.md)
+从业务问题出发，结合市场和广告数据确定具体动作，执行后核验结果，再把跑通的方法整理成团队可复用的说明。
 
-### 02｜多市场获客与创作者广告
-
-结合搜索广告、多语言文案和 KOL 原帖授权投流开展获客。通过国家收入、购买表现和受众分布分析，支持市场选择与广告结构调整。
-
-**已开展的工作：**关键词与文案优化、达人广告地域调整和命名管理、多市场分析。
-
-[查看案例](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/multimarket-acquisition.md)
-
-### 03｜产品价值表达与官网转化
-
-围绕研究者的实际任务，梳理首页表达、导航、功能演示、论文发表案例和作者奖励内容，让用户更容易理解产品能做什么、如何开始。
-
-**推进中：**官网规划、内容与原型。转化效果仍需上线后验证。
-
-[查看案例](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/product-messaging-and-conversion.md)
-
-## Skills（Agent 技能）
-
-- **[software-demo-mg-animation](https://github.com/aidenduan-growth/software-demo-mg-animation)** — 用原生 macOS Swift 制作 60fps 软件产品演示 MG 动画的 Agent Skill：横屏 UI 演示、竖屏 9:16 文字生成视频展示广告、带立体声音效的多场景品牌和产品宣传片。
-
-## 常用工具
-
-Codex · MCP · API · Google Ads · Meta Ads · GA4 · Mixpanel
-
----
-
-边做边学，分享跑通的方法。
+**常用工具：**Google Ads · Meta Ads · GA4 · Mixpanel · Codex · MCP · API

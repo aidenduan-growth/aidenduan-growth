@@ -1,65 +1,35 @@
 # Aiden Duan
 
-**International Growth · AI Agent Workflows**
+**International Growth for AI Products**
 
-**Growth Lead at [FigureLabs](https://www.figurelabs.ai) · Shenzhen**
+Growth Lead at [FigureLabs](https://www.figurelabs.ai) · Shenzhen · December 2025–present
 
-8 years in international marketing, from DTC brands to AI applications. I work across paid acquisition, conversion optimization, creator partnerships, and growth analytics.
+8 years in international marketing, from DTC brands to AI applications. I work across paid acquisition, conversion optimization, creator partnerships, and growth analytics. I use AI agents to make reporting, campaign operations, and product demonstrations repeatable.
 
-I use AI agents to turn everyday growth tasks into repeatable workflows—from reading campaign data to executing and verifying updates.
+[中文介绍](./README.zh-CN.md)
 
-[中文介绍](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/README.zh-CN.md)
+## Selected work
 
-## What I work on
+### FigureLabs · International acquisition and growth operations
 
-| Area | My work |
-| --- | --- |
-| Paid acquisition | Google Ads and Meta Ads; campaign structure, keywords, creative, and budget decisions |
-| International growth | Market prioritization and multilingual campaigns |
-| Creator marketing | Instagram content, KOL partnerships, and Meta Partnership Ads |
-| Conversion | Landing pages, product messaging, and product demonstrations |
-| Growth operations | GA4, Mixpanel, recurring reports, and agent-assisted execution |
+Growth work for an AI scientific-visualization product: reach researchers across markets, explain the product through their tasks, and connect acquisition with business outcomes.
 
-## Featured project: FigureLabs
+- **Acquisition:** Google Ads, Meta Ads, multilingual campaigns, and creator-authorized advertising.
+- **Operations:** recurring reports, API-based campaign updates, and platform read-back checks.
+- **Product marketing:** website messaging, demonstrations, and conversion planning with product, design, and content teammates.
 
-**Growth Lead · December 1, 2025–present**
+[Project overview →](./case-studies/figurelabs-growth.md) · [Advertising workflows](./case-studies/agent-assisted-ad-operations.md) · [Market approach](./case-studies/multimarket-acquisition.md) · [Website work](./case-studies/product-messaging-and-conversion.md)
 
-FigureLabs helps researchers generate and edit scientific illustrations, flowcharts, and data plots with AI. My work connects international acquisition, product communication, and agent-assisted growth operations.
+### Product demo videos · A reusable AI Agent Skill
 
-[View the project →](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/figurelabs-growth.md)
+Turn product screens and a marketing brief into animated demonstrations, vertical showcase ads, and brand promos. The repository includes the skill instructions, Swift renderers, and FigureLabs example assets.
 
-### 01 · Agent-assisted advertising operations
+[![Rendered UI animation from the included FigureLabs example](https://raw.githubusercontent.com/aidenduan-growth/software-demo-mg-animation/main/docs/demo-preview.gif)](https://github.com/aidenduan-growth/software-demo-mg-animation)
 
-Connected Codex, advertising APIs, analytics, and team documents to support campaign analysis, recurring reports, and verified campaign updates. Documented a repeatable setup process for teammates.
+[See the demo and use the skill →](https://github.com/aidenduan-growth/software-demo-mg-animation)
 
-**In practice:** daily and weekly reporting; campaign changes with platform read-back checks.
+## How I work
 
-[Read the case →](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/agent-assisted-ad-operations.md)
+Start with a business question, connect market and campaign data, make a specific change, and verify what happened. Turn useful workflows into instructions that teammates can reuse.
 
-### 02 · Multimarket acquisition and creator ads
-
-Work across search advertising, multilingual messaging, and creator-authorized ads. Use country-level business performance and audience data to guide market selection and campaign structure.
-
-**In practice:** search keyword and copy updates; creator-ad targeting and naming; market analysis.
-
-[Read the case →](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/multimarket-acquisition.md)
-
-### 03 · Product messaging and website conversion
-
-Translate scientific-visualization features into clear researcher use cases. Work on homepage messaging, navigation, demonstrations, publication examples, and author-program content.
-
-**In progress:** website planning, content, and prototypes. Conversion impact is still to be evaluated.
-
-[Read the case →](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/product-messaging-and-conversion.md)
-
-## Skills
-
-- **[software-demo-mg-animation](https://github.com/aidenduan-growth/software-demo-mg-animation)** — Agent Skill for making software product demo motion-graphics videos in native macOS Swift at 60fps: landscape UI demos, 9:16 text-to-video showcase ads, and multi-scene brand/product promo films with stereo sound effects.
-
-## Tools I use
-
-Codex · MCP · APIs · Google Ads · Meta Ads · GA4 · Mixpanel
-
----
-
-Learn by doing. Share what works.
+**Tools:** Google Ads · Meta Ads · GA4 · Mixpanel · Codex · MCP · APIs
