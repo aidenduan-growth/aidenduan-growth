@@ -52,6 +52,28 @@ Translate scientific-visualization features into clear researcher use cases. Wor
 
 [Read the case →](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/product-messaging-and-conversion.md)
 
+## Skills
+
+Agent Skills I built and use in my own workflows. Each skill is a folder under [`skills/`](./skills) with a `SKILL.md` that an AI coding agent (Codex, Claude Code, Cursor, and others) can read and follow.
+
+| Skill | What it does | Requirements |
+| --- | --- | --- |
+| [`software-demo-mg-animation`](./skills/software-demo-mg-animation) | Makes software product demo motion-graphics videos in native macOS Swift at 60fps: landscape UI demos, 9:16 text-to-video showcase ads, and multi-scene brand/product promo films with stereo sound effects | macOS with Xcode Command Line Tools (`swiftc`) |
+
+### Install
+
+```bash
+npx skills add aidenduan-growth/aidenduan-growth --skill software-demo-mg-animation
+```
+
+### Use
+
+Ask your agent explicitly, for example:
+
+```text
+Use $software-demo-mg-animation to make a 1920×1080 UI demo of this product.
+```
+
 ## Tools I use
 
 Codex · MCP · APIs · Google Ads · Meta Ads · GA4 · Mixpanel
