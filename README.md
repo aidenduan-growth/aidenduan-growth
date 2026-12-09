@@ -8,7 +8,7 @@
 
 I use AI agents to turn everyday growth tasks into repeatable workflows—from reading campaign data to executing and verifying updates.
 
-[中文介绍](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/README.zh-CN.md)
+[中文介绍](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/README.zh-CN.md)
 
 ## What I work on
 
@@ -26,7 +26,7 @@ I use AI agents to turn everyday growth tasks into repeatable workflows—from r
 
 FigureLabs helps researchers generate and edit scientific illustrations, flowcharts, and data plots with AI. My work connects international acquisition, product communication, and agent-assisted growth operations.
 
-[View the project →](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/figurelabs-growth.md)
+[View the project →](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/figurelabs-growth.md)
 
 ### 01 · Agent-assisted advertising operations
 
@@ -34,7 +34,7 @@ Connected Codex, advertising APIs, analytics, and team documents to support camp
 
 **In practice:** daily and weekly reporting; campaign changes with platform read-back checks.
 
-[Read the case →](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/agent-assisted-ad-operations.md)
+[Read the case →](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/agent-assisted-ad-operations.md)
 
 ### 02 · Multimarket acquisition and creator ads
 
@@ -42,7 +42,7 @@ Work across search advertising, multilingual messaging, and creator-authorized a
 
 **In practice:** search keyword and copy updates; creator-ad targeting and naming; market analysis.
 
-[Read the case →](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/multimarket-acquisition.md)
+[Read the case →](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/multimarket-acquisition.md)
 
 ### 03 · Product messaging and website conversion
 
@@ -50,7 +50,7 @@ Translate scientific-visualization features into clear researcher use cases. Wor
 
 **In progress:** website planning, content, and prototypes. Conversion impact is still to be evaluated.
 
-[Read the case →](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/product-messaging-and-conversion.md)
+[Read the case →](https://github.com/aidenduan-growth/aidenduan-growth/blob/main/case-studies/product-messaging-and-conversion.md)
 
 ## Tools I use
 
