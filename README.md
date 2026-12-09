@@ -1,4 +1,6 @@
-# Marketing × AI Agents
+# Aiden Duan
+
+**International Growth · AI Agent Workflows**
 
 **Growth Lead at [FigureLabs](https://www.figurelabs.ai) · Shenzhen**
 
@@ -18,7 +20,13 @@ I use AI agents to turn everyday growth tasks into repeatable workflows—from r
 | Conversion | Landing pages, product messaging, and product demonstrations |
 | Growth operations | GA4, Mixpanel, recurring reports, and agent-assisted execution |
 
-## Selected work
+## Featured project: FigureLabs
+
+**Growth Lead · December 1, 2025–present**
+
+FigureLabs helps researchers generate and edit scientific illustrations, flowcharts, and data plots with AI. My work connects international acquisition, product communication, and agent-assisted growth operations.
+
+[View the project →](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/figurelabs-growth.md)
 
 ### 01 · Agent-assisted advertising operations
 
@@ -43,13 +51,6 @@ Translate scientific-visualization features into clear researcher use cases. Wor
 **In progress:** website planning, content, and prototypes. Conversion impact is still to be evaluated.
 
 [Read the case →](https://github.com/a18382268044-arch/a18382268044-arch/blob/main/case-studies/product-messaging-and-conversion.md)
-
-## Current role
-
-**FigureLabs · Growth Lead**  
-December 2025–present
-
-FigureLabs helps researchers generate and edit scientific illustrations, flowcharts, and data plots with AI.
 
 ## Tools I use
 
