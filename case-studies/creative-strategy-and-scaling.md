@@ -38,7 +38,7 @@ This also shapes collaboration: the brief states the user problem and the variab
 
 In my [public retrospective, published October 26, 2026](https://x.com/DuanAiden/status/2114688299482943883), I described a workflow that had developed into **400+ advertising creative assets per month across the team**, with scaling guided by the business's return target.
 
-That is production volume reported in the retrospective. It is not an individual asset count or a claim of measured conversion-rate or ROAS improvement.
+The retrospective records team production volume. Advertising effectiveness is evaluated separately through campaign results.
 
 The substantive deliverable was a repeatable relationship between briefs, production, tests, feedback, and the next production cycle.
 
@@ -66,12 +66,12 @@ Creative strategy includes deciding what to keep simple, what deserves a new var
 4. **让反馈决定下一轮。** 有效的单图继续做；值得延伸的方向再换表达、场景或开头。制作复杂度本身不是继续投入的依据。
 5. **协调生产与投放。** 让设计师、创作者和执行同事理解每个版本的目的，再把结果带回下一轮需求。
 
-[查看配套创意测试框架](../resources/creative-testing-matrix.md#中文)。其中的示例用于说明如何写需求，不是虚构的历史投放结果。
+[查看配套创意测试框架](../resources/creative-testing-matrix.md#中文)。其中的示例需求用于展示方法，可按具体产品和受众调整。
 
 ### 交付与规模
 
 我在 [2026 年 10 月 26 日的公开复盘](https://x.com/DuanAiden/status/2114688299482943883)中记录，团队素材生产发展到**每月 400 多条广告素材**，并在业务回报目标约束下持续测试和扩量。
 
-这个数字表示公开复盘中的团队素材生产量，不代表个人独立制作量，也不等于已验证的转化率或 ROAS 提升。
+该数字按团队月度素材生产量记录；转化率和 ROAS 需要通过投放结果单独评估。
 
 这项工作的核心交付，是将需求拆解、生产协作、测试、反馈和下一轮迭代形成持续运转的流程。
