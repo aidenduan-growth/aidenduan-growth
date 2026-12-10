@@ -1,76 +1,26 @@
 # Aiden Duan
 
-**AI 产品海外增长**
+**AI 产品增长营销**
 
-[FigureLabs](https://www.figurelabs.ai) 增长负责人 · 深圳 · 2025.12.01—至今
+[FigureLabs](https://www.figurelabs.ai) 增长负责人 · 深圳 · 2025.12—至今
 
-我有 8 年出海营销经验，从 DTC 品牌到 AI 应用，工作覆盖效果广告、创意策略、社交媒体营销、产品价值表达和落地页转化。
+8 年出海营销经验，从 DTC 品牌到 AI 产品，专注效果广告、创意策略、社交媒体营销与落地页转化。
 
-目前在 FigureLabs，我既做增长规划，也亲自推进执行：选择市场、组织素材生产与测试、协调创作者投流，并把广告与业务数据转化为具体的调整。
-
-[English](./README.md) · [X · @DuanAiden](https://x.com/DuanAiden) · [案例目录](./case-studies/README.md#中文)
+[English](./README.md) · [X · @DuanAiden](https://x.com/DuanAiden) · [a18382268044@gmail.com](mailto:a18382268044@gmail.com) · 微信：duanbj
 
 ## 我的工作方向
 
 | 方向 | 具体工作 |
 | --- | --- |
-| 效果广告 | Google Ads、Meta Ads；广告结构、搜索意图、关键词、文案、定向与预算决策 |
-| 创意策略与测试 | 用户痛点、卖点、受众、开头、格式、素材生产协调，以及根据投放反馈持续迭代 |
-| 海外市场 | 国家业务表现分析、市场优先级、多语言表达与本地化投放 |
-| 社媒与创作者营销 | Instagram 内容、KOL 合作与 Meta 达人原帖授权广告 |
-| 产品营销与 CRO | 产品定位、首页表达、落地页、功能演示与转化规划 |
-| 增长分析与运营 | 数据口径、定期广告复盘，以及用于日常营销工作的 AI Agent 流程 |
+| 效果广告 | Google Ads、Meta Ads 策略、投放与扩量 |
+| 创意策略与测试 | 创意方向、开头、素材形式与效果迭代 |
+| 海外市场 | 市场优先级、本地化与多语言投放 |
+| 社媒与创作者 | Instagram 营销、创作者合作与授权广告 |
+| 产品营销与 CRO | 产品价值表达、落地页与转化优化 |
+| 增长分析与运营 | 效果分析、报表与 AI 辅助工作流 |
 
-## FigureLabs｜海外增长实践
+## Open source
 
-FigureLabs 面向研究者，提供科研插图、流程图和数据图表的 AI 生成与编辑能力。我的工作覆盖获客、产品表达，以及与设计、内容和产品团队的协作。
-
-[查看项目背景与职责 →](./case-studies/figurelabs-growth.md#中文)
-
-### 创意策略、素材生产与测试
-
-围绕用户痛点、产品卖点、受众、场景、开头和广告格式组织创意方向，协调设计、AI 素材、创作者内容，以及实拍和录屏演示。
-
-通过投放反馈判断哪些方向值得继续迭代，并扩大有效方向的素材生产和投放。案例结合我在 X 的公开复盘，说明从单图测试到多种素材形式的生产流程。
-
-[查看创意案例 →](./case-studies/creative-strategy-and-scaling.md#中文) · [打开创意测试框架](./resources/creative-testing-matrix.md#中文)
-
-### 效果广告、多市场获客与创作者投流
-
-结合市场、语言、搜索意图与广告目标开展投放，检查受众、文案、产品活动和实际定向是否一致。
-
-案例展开了语言清理、动态文案问题、活动表达修正和达人广告配置，并区分已经完成的调整与分析、测试建议。
-
-[查看获客案例 →](./case-studies/multimarket-acquisition.md#中文)
-
-### 将 AI Agent 用于增长运营
-
-通过 Codex、MCP 和广告平台 API，支持定时报表与日常维护。先明确业务请求，再分析和执行，最后回读平台状态核验结果。
-
-案例包含报表、关键词与文案维护、达人广告命名和地域调整的实际过程，以及遇到核验不完整时如何交代状态。
-
-[查看运营案例 →](./case-studies/agent-assisted-ad-operations.md#中文) · [打开报表需求模板](./resources/ad-reporting-brief.md#中文)
-
-### 产品价值表达与落地页 CRO
-
-围绕科研任务，规划从理解用途、查看效果，到注册和完成首次任务的路径，推进首页、导航、论文使用证据与作者奖励内容。
-
-案例包含具体页面结构判断和效果评估方案。官网工作仍在推进，转化效果需要上线后验证。
-
-[查看官网与 CRO 案例 →](./case-studies/product-messaging-and-conversion.md#中文)
-
-## 我如何推进增长工作
-
-- **从用户与业务问题出发。** 让卖点、素材、渠道和转化路径服务于同一个任务。
-- **让证据支持下一步动作。** 对齐时间范围和指标口径，再测试与迭代。
-- **跟进到交付。** 协调同事、执行广告工作、核验修改，并沉淀可复用的流程。
-
-## 深入查看
-
-[完整案例目录](./case-studies/README.md#中文) · [营销工作框架](./resources/README.md#中文) · [X 上的增长分享](https://x.com/DuanAiden)
-
-## 常用工具
-
-**获客：**Google Ads · Meta Ads  
-**分析：**GA4 · Mixpanel  
-**Agent 工作流：**Codex · MCP · API
+| 仓库 | 功能 |
+| --- | --- |
+| [software-demo-mg-animation](https://github.com/aidenduan-growth/software-demo-mg-animation) | 用于制作软件产品演示与宣传视频的 Agent Skill。 |
