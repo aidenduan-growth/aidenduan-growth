@@ -4,7 +4,7 @@
 
 Growth Lead at [FigureLabs](https://www.figurelabs.ai) · Shenzhen · Dec 2025–present
 
-8 years in international marketing, from DTC brands to AI products. Focused on paid acquisition, creative strategy, social media marketing, and product growth.
+8 years in international marketing, from DTC brands to AI products. Focused on paid acquisition, creative strategy, social media marketing, and landing page CRO.
 
 [中文介绍](./README.zh-CN.md) · [X · @DuanAiden](https://x.com/DuanAiden) · [a18382268044@gmail.com](mailto:a18382268044@gmail.com) · WeChat: duanbj
 
@@ -14,9 +14,9 @@ Growth Lead at [FigureLabs](https://www.figurelabs.ai) · Shenzhen · Dec 2025�
 | --- | --- |
 | Paid acquisition | Google Ads and Meta Ads strategy, campaigns, and scaling |
 | Creative strategy & testing | Creative angles, hooks, formats, and performance-led iteration |
-| Key markets | United States, South Korea, and Japan |
+| International markets | Market prioritization, localization, and multilingual campaigns |
 | Social media & creators | Instagram marketing, creator partnerships, and Partnership Ads |
-| Product marketing & growth | Product positioning, requirements, user journeys, prototyping, and CRO |
+| Product marketing & CRO | Product messaging, landing pages, and conversion optimization |
 | Growth analytics & operations | Performance analysis, reporting, and AI-assisted workflows |
 
 ## Open source
