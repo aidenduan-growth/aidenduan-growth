@@ -14,9 +14,9 @@ Growth Lead at [FigureLabs](https://www.figurelabs.ai) · Shenzhen · Dec 2025�
 | --- | --- |
 | Paid acquisition | Google Ads and Meta Ads strategy, campaigns, and scaling |
 | Creative strategy & testing | Creative angles, hooks, formats, and performance-led iteration |
-| International markets | Market prioritization, localization, and multilingual campaigns |
 | Social media & creators | Instagram marketing, creator partnerships, and Partnership Ads |
-| Product marketing & CRO | Product messaging, landing pages, and conversion optimization |
+| Product marketing | Product positioning and messaging |
+| Landing page CRO | Landing page structure, content, and conversion optimization |
 | Growth analytics & operations | Performance analysis, reporting, and AI-assisted workflows |
 
 ## Open source
